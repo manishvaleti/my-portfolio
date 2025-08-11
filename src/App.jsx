@@ -194,7 +194,7 @@ const About = ({ summary }) => (
             </div>
             <div className="md:col-span-2 flex justify-center items-center">
                 <div className="w-64 h-64 rounded-lg bg-slate-800 border-2 border-teal-400 relative group">
-                     <img src="./image.jpeg" alt="Manish Valeti" className="w-full h-full object-cover rounded-md transition-transform duration-300 group-hover:translate-x-2 group-hover:-translate-y-2" />
+                     <img src={`${import.meta.env.BASE_URL}image.jpeg`} alt="Manish Valeti" className="w-full h-full object-cover rounded-md transition-transform duration-300 group-hover:translate-x-2 group-hover:-translate-y-2" />
                      <div className="absolute inset-0 border-2 border-teal-400 rounded-md transition-transform duration-300 group-hover:-translate-x-2 group-hover:translate-y-2"></div>
                 </div>
             </div>
@@ -460,7 +460,7 @@ const App = () => {
             {/* Header */}
             <header className="fixed top-0 left-0 right-0 z-40 bg-slate-900/80 backdrop-blur-sm shadow-md transition-transform duration-300">
                 <nav className="flex items-center justify-between p-4 px-6 md:px-10">
-                    <a href="#hero" onClick={(e) => { e.preventDefault(); handleNavClick('hero'); }} className="text-teal-400 font-bold text-2xl font-mono z-50"><img src="./logo.png" alt="MV" className="h-10"/></a>
+                    <a href="#hero" onClick={(e) => { e.preventDefault(); handleNavClick('hero'); }} className="text-teal-400 font-bold text-2xl font-mono z-50"><img src={`${import.meta.env.BASE_URL}logo.png`} alt="MV" className="h-10"/></a>
                     <div className="hidden md:flex items-center gap-6 font-mono text-sm">
                         {sections.slice(1).map((section, i) => (
                              <a key={section} href={`#${section}`} onClick={(e) => { e.preventDefault(); handleNavClick(section); }} className={`capitalize transition-colors ${activeSection === section ? 'text-teal-400' : 'text-slate-300 hover:text-teal-400'}`}>
